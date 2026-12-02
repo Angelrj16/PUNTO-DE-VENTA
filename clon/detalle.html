@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Escáner de código de barras por cámara y detalle del producto identificado en RAFA'S." />
+    <title>RAFA'S · Escáner y Detalle</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./index.html" aria-label="Inicio de RAFA'S">
+          <span class="brand-badge" aria-hidden="true">R</span>
+          <span>RAFA'S</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="main-nav"
+          data-nav-toggle
+        >
+          Menú
+        </button>
+        <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+          <a class="nav-link" href="./index.html">Inicio</a>
+          <a class="nav-link" href="./listado.html">Ingreso y Catálogo</a>
+          <a class="nav-link is-active" href="./detalle.html">Escáner y Detalle</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="scanner-box" aria-labelledby="scanner-title">
+        <h1 id="scanner-title">Bienvenido, vamos a escanear tu código de barras</h1>
+        <p style="color: #cbd5e1; margin-top: 0.35rem;">
+          Activa la cámara o simula una lectura para verificar el código hash del producto.
+        </p>
+
+        <div id="camera-viewport" class="camera-viewport">
+          <video id="camera-video" autoplay playsinline muted></video>
+          <span id="camera-placeholder" style="color: #94a3b8; padding: 1rem;">
+            Vista de cámara lista para escanear
+          </span>
+          <div class="scan-laser" aria-hidden="true"></div>
+        </div>
+
+        <div class="hero-actions" style="justify-content: center;">
+          <button id="btn-start-scan" class="btn btn-primary" type="button">
+            Activar cámara / Escanear
+          </button>
+          <a class="btn btn-outline" href="./listado.html" style="color: #ffffff; border-color: rgba(255,255,255,0.3);">
+            Ver catálogo completo
+          </a>
+        </div>
+
+        <div id="scan-status" class="status-banner" role="status" aria-live="polite">
+          En espera de código de barras...
+        </div>
+      </section>
+
+      <section style="margin-top: 2rem;" aria-labelledby="detail-heading">
+        <h2 id="detail-heading" class="section-title" style="margin-top: 0;">Producto identificado</h2>
+        <div id="product-detail-container" class="card">
+          <p>Selecciona un producto del catálogo o presiona <strong>Activar cámara / Escanear</strong>.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span><strong>RAFA'S</strong> · Punto de Venta con Lector de Código de Barras</span>
+        <span>Sprint 1 · Ingeniería Inversa</span>
+      </div>
+    </footer>
+
+    <script src="./main.js"></script>
+  </body>
+</html>

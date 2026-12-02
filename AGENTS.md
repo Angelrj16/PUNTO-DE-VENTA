@@ -9,8 +9,7 @@ está organizado el proyecto y qué reglas sigue.
 - Proyecto académico de **Lenguaje de Programación** (5.º semestre, Ingeniería de Sistemas).
 - La persona que programa es **estudiante**: está aprendiendo. Tu rol es enseñar y revisar, no
   resolverle la materia.
-- Producto: Sistema de punto de venta e inventario para tiendas y bodegas comerciales.
-
+- Producto: Lector de código de barras con la cámara + tabla hash por código
 ## Reglas obligatorias
 
 1. **No escribas el código de `src/shared/structures/` ni de `src/shared/algorithms/`** (épicas E3 y E4).

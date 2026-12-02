@@ -3,17 +3,95 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Recreación · Inicio</title>
+    <meta name="description" content="RAFA'S Punto de Venta con lector de código de barras por cámara y tabla hash." />
+    <title>RAFA'S · Inicio y Bienvenida</title>
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <header>
-      <!-- Tu marca, no la del sitio original -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./index.html" aria-label="Inicio de RAFA'S">
+          <span class="brand-badge" aria-hidden="true">R</span>
+          <span>RAFA'S</span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="main-nav"
+          data-nav-toggle
+        >
+          Menú
+        </button>
+        <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+          <a class="nav-link is-active" href="./index.html">Inicio</a>
+          <a class="nav-link" href="./listado.html">Ingreso y Catálogo</a>
+          <a class="nav-link" href="./detalle.html">Escáner y Detalle</a>
+        </nav>
+      </div>
     </header>
-    <main>
-      <!-- Pantalla 1 de 3 -->
+
+    <main class="container">
+      <section class="hero" aria-labelledby="welcome-title">
+        <div>
+          <span class="hero-tag">Punto de Venta Inteligente</span>
+          <h1 id="welcome-title">Bienvenido a RAFA'S, vamos a escanear tu código de barras</h1>
+          <p>
+            Gestiona tu inventario con velocidad. Registra productos con un identificador único
+            vinculado a un código hash e identifícalos al instante con la cámara de tu dispositivo.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="./detalle.html">Iniciar escaneo</a>
+            <a class="btn btn-secondary" href="./listado.html">Ingresar producto</a>
+          </div>
+        </div>
+
+        <aside class="hero-visual" aria-label="Vista previa del escáner">
+          <div class="scan-preview-box">
+            <div class="barcode-bars" aria-hidden="true"></div>
+            <p><strong>Lector por cámara listo</strong></p>
+            <p>Búsqueda directa $O(1)$ mediante tabla hash por código.</p>
+          </div>
+          <div class="product-meta">
+            <span>Productos activos en catálogo</span>
+            <strong id="home-product-count">0</strong>
+          </div>
+        </aside>
+      </section>
+
+      <h2 class="section-title">Cómo funciona RAFA'S</h2>
+      <section class="features-grid" aria-label="Funcionalidades principales">
+        <article class="card">
+          <h3>1. Ingreso con hash único</h3>
+          <p>
+            Carga nombre, precio, cantidad, detalles e imagen opcional. El sistema genera un código
+            único vinculado a un hash exclusivo para cada producto.
+          </p>
+        </article>
+        <article class="card">
+          <h3>2. Escaneo con cámara</h3>
+          <p>
+            Abre la cámara web o móvil con indicador de procesamiento en vivo para evitar bloqueos y
+            confirmar cada lectura al instante.
+          </p>
+        </article>
+        <article class="card">
+          <h3>3. Diseño claro y ágil</h3>
+          <p>
+            Interfaz limpia en tonos negro, gris elegante y turquesa, adaptada tanto a teléfonos de
+            375 px como a pantallas de escritorio de 1280 px.
+          </p>
+        </article>
+      </section>
     </main>
-    <footer></footer>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <span><strong>RAFA'S</strong> · Punto de Venta con Lector de Código de Barras</span>
+        <span>Sprint 1 · Ingeniería Inversa</span>
+      </div>
+    </footer>
+
     <script src="./main.js"></script>
   </body>
 </html>
