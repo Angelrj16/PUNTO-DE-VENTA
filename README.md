@@ -3,6 +3,15 @@
 > Punto de venta con lector de código de barras por cámara y tabla hash por código.
 > Alumno: Angel Rafael Jimenez Diaz · Sitio de referencia: Loyverse · [PRD](docs/PRD.md) · URL publicada: (se completa en el Sprint 5)
 
+## Sprint 1 · Comparación (RAFA'S vs. Loyverse)
+
+- **Marca propia:** RAFA'S (paleta negro `#0F172A`, gris claro `#F3F4F6`, blanco y turquesa `#0D9488`).
+- **Pantallas recreadas en `clon/`:**
+  1. `clon/index.html`: Pantalla principal de bienvenida y acceso al escáner.
+  2. `clon/listado.html`: Ingreso de productos (generación de hash único) y catálogo buscable.
+  3. `clon/detalle.html`: Escaneo con cámara (simulación/en vivo con indicador de procesamiento) y detalle del producto.
+- **Documentación y hallazgos:** Ver [docs/ingenieria-inversa.md](docs/ingenieria-inversa.md).
+
 Plantilla del proyecto de **Lenguaje de Programación · 2026**.
 La guía completa de la actividad está en el repositorio del curso:
 **https://github.com/Jeisonpernia/lenguaje-programacion**
